@@ -3,7 +3,7 @@ prix = float(input("Prix : "))
 quantite = int(input("Quantite : "))
 remise = float(input("Remise en % : "))
 total = prix * quantite
-remise = total * 10/100
+remise = total * 10/ 100
 payer = total - remise 
 print(f"{quantite} * {article}")
 print(f"total : {total:.2f} DH")
